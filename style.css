@@ -1,0 +1,13 @@
+:root{color-scheme:light dark;--bg:light-dark(#eaf6fd,#0e2a3e);--ink:light-dark(#10283b,#eaf6ff);--card:light-dark(#fff,#163b55)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:760px;margin:auto;padding:40px 20px 60px}
+h1{font-size:40px;line-height:1.1;margin:0 0 8px}
+h2{font-size:24px;margin:36px 0 8px}
+a{color:inherit}
+.games{display:grid;gap:16px;margin-top:24px}
+.game{display:flex;gap:16px;align-items:center;background:var(--card);border-radius:20px;padding:16px}
+.game img{width:88px;height:88px;border-radius:20px;flex:none}
+.game h3{margin:0;font-size:21px}
+.game p{margin:2px 0 0}
+footer{margin-top:40px;font-size:15px;opacity:.8}
