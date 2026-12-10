@@ -1,0 +1,19 @@
+/* Shared full-screen game shell. Safe-area padding keeps the HUD clear of notches. */
+@font-face{font-family:"Baloo 2";src:url(Baloo2.woff2) format("woff2");font-weight:400 800;font-display:swap}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;height:100%;overflow:hidden;background:#10283b;font:16px/1.5 "Baloo 2",system-ui,sans-serif;-webkit-tap-highlight-color:transparent}
+.stage{position:fixed;inset:0;overflow:hidden;touch-action:none;user-select:none;-webkit-user-select:none}
+.stage>*{position:absolute}
+.hud{left:0;right:0;top:0;display:flex;justify-content:space-between;padding:calc(env(safe-area-inset-top) + 10px) 16px 10px;font-weight:800;font-size:20px;color:#10283b;pointer-events:none;z-index:5}
+.over{inset:0;display:none;flex-direction:column;align-items:center;justify-content:center;gap:12px;background:rgba(16,40,59,.8);color:#fff;text-align:center;padding:24px;z-index:20}
+.over.on{display:flex}
+.over h3{font-size:34px;line-height:1.05;margin:0}
+.over p{max-width:30ch;margin:0}
+.big{font:inherit;font-weight:800;font-size:20px;border:0;border-radius:18px;padding:10px 22px;min-height:52px;background:#ffcf3a;color:#10283b;cursor:pointer;box-shadow:0 4px 0 #c99a10}
+.big.alt{background:#fff;box-shadow:0 4px 0 #b9c6d0}
+.link{font:inherit;font-size:15px;background:none;border:0;color:#fff;text-decoration:underline;min-height:44px;cursor:pointer}
+.gate input{font:inherit;font-size:24px;width:130px;text-align:center;border-radius:12px;border:0;padding:6px}
+.shake{animation:sh .35s}
+@keyframes sh{25%{translate:-8px}75%{translate:8px}}
+button:focus-visible{outline:3px solid #fff;outline-offset:2px}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
