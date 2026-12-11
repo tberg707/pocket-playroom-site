@@ -1,4 +1,0 @@
-<!doctype html><title>bridge</title><script>
-window.addEventListener('message',async e=>{const n=e.data&&e.data.ppGet;if(!n)return;try{const r=await fetch(n,{cache:'no-store'});const b=await r.arrayBuffer();e.source.postMessage({ppName:n,ppBuf:b},e.origin,[b]);}catch(err){e.source.postMessage({ppName:n,ppErr:String(err)},e.origin);}});
-if(window.opener)window.opener.postMessage({ppReady:true},'*');
-</script>
